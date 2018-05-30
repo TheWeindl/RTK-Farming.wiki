@@ -1,0 +1,2 @@
+## Version v0.1
+First version of the RTK system. The goal of this version is to set up the environment combining the Raspberry Pi 3 B+, QT framework for displaying information and GUI and the SFML framework for rendering custom GUI and 2D/3D views. Furthermore it should be possible to display the actual position of the system using the GPS tracker. This will be the final test before going on to the next version.
